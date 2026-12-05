@@ -1,0 +1,20 @@
+{
+  "name": "pyvim",
+  "package": "pyvim",
+  "version": "1.0.0",
+  "title": "مكتبة pyvim — مكتبة pyvim للغة APL للغة APL",
+  "description": "مكتبة pyvim للغة APL. كلمات عربية للغة APL تلف حزمة pyvim.",
+  "entry": "pyvim_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyvim"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyvim"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyvim"
+}
