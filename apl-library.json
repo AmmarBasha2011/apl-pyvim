@@ -3,7 +3,7 @@
  "package": "pyvim",
  "version": "1.0.0",
  "title": "مكتبة pyvim للغة APL",
- "description": "مكتبة pyvim للغة APL. كلمات عربية للغة APL تلف حزمة pyvim.",
+ "description": "محرّر نصوص بنمط vi بأسماء عربية: الأوامر والإكمال والتقارير.",
  "entry": "pyvim_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
