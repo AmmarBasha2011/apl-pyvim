@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة pyvim للغة APL
 
 مكتبة pyvim للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyvim`.
